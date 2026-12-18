@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root{font-family:'DM Sans',sans-serif;color:#202438;background:#f6f7fb;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+.app-shell{max-width:1000px;margin:auto;padding:0 30px}
+.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e7e9f0}
+.brand{display:flex;align-items:center;gap:10px;color:#202438;text-decoration:none;font:800 21px Manrope,sans-serif;letter-spacing:-1px}
+.brand-mark{display:grid;place-items:center;width:34px;height:34px;background:#6558d3;color:white;border-radius:11px}
+.topbar-label,.eyebrow{font-size:10px;letter-spacing:1.7px;font-weight:700;color:#85899c}
+.hero{display:flex;align-items:flex-end;justify-content:space-between;padding:62px 0 48px}
+.eyebrow{margin:0 0 12px}
+h1,h2,h3,p{margin-top:0}
+h1{font:800 clamp(38px,6vw,58px)/1.08 Manrope,sans-serif;letter-spacing:-2.8px;margin-bottom:15px}
+h1 span{color:#6558d3}
+.hero-copy{color:#85899c;margin:0;font-size:14px}
+.hero-stats{display:flex;gap:34px;padding-bottom:5px}
+.hero-stats div{display:flex;flex-direction:column;gap:4px}
+.hero-stats strong{font:800 28px Manrope,sans-serif}
+.hero-stats span{font-size:12px;color:#85899c}
+.workspace{background:#fff;border:1px solid #e9eaf1;border-radius:18px;padding:28px;box-shadow:0 12px 40px #30365a08}
+.section-heading{display:flex;align-items:center;justify-content:space-between}
+.section-heading .eyebrow{margin-bottom:5px}
+h2{font:700 22px Manrope,sans-serif;letter-spacing:-.6px;margin:0}
+.primary-button,.secondary-button{border:0;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 15px;font-size:12px;font-weight:700}
+.primary-button{background:#6558d3;color:#fff;box-shadow:0 5px 12px #6558d32b}
+.primary-button:hover{background:#5548c3}
+.primary-button:disabled{opacity:.65;cursor:wait}
+.secondary-button{background:#f0effb;color:#5d51c6}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:25px 0 18px}
+.filters{display:flex;gap:5px;background:#f5f5f9;padding:4px;border-radius:10px}
+.filter{display:flex;align-items:center;gap:6px;border:0;background:transparent;color:#85899c;padding:8px 10px;border-radius:7px;font-size:11px;font-weight:600}
+.filter.active{background:#fff;color:#5145bb;box-shadow:0 1px 4px #20243812}
+.search-box{height:36px;border:1px solid #e9eaf1;border-radius:8px;padding:0 10px;display:flex;align-items:center;gap:7px;color:#999}
+.search-box input{border:0;outline:0;width:145px;font-size:11px;color:#202438}
+.list-meta{display:flex;justify-content:space-between;color:#999;font-size:10px;padding:0 2px 10px}
+.todo-list{display:flex;flex-direction:column;gap:9px}
+.todo-card{display:flex;align-items:flex-start;gap:13px;padding:15px;border:1px solid #ececf2;border-radius:11px;transition:border .2s,background .2s}
+.todo-card:hover{border-color:#d7d2fa;background:#fdfdff}
+.check-button{flex:none;width:21px;height:21px;border:1.5px solid #d5d6e2;border-radius:7px;background:#fff;color:white;display:grid;place-items:center;margin-top:1px}
+.check-button.checked{background:#6558d3;border-color:#6558d3}
+.todo-content{flex:1;min-width:0}
+.todo-heading{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.todo-heading h3{font-size:13px;font-weight:700;margin:0}
+.todo-content p{font-size:11px;line-height:1.5;color:#85899c;margin:6px 0}
+.priority{font-size:9px;text-transform:capitalize;padding:3px 7px;border-radius:20px;font-weight:700}
+.priority.low{background:#e9f7ef;color:#32855a}.priority.medium{background:#fff4df;color:#b27b22}.priority.high{background:#ffebeb;color:#c64d58}
+.due-date{display:inline-flex;align-items:center;gap:5px;color:#999;font-size:10px;margin-top:5px}
+.is-complete .todo-heading h3{text-decoration:line-through;color:#a5a6b2}
+.todo-actions{display:flex;gap:4px}
+.icon-button{width:30px;height:30px;display:grid;place-items:center;border:0;border-radius:7px;background:transparent;color:#9698a8}
+.icon-button:hover{background:#f0effb;color:#5d51c6}.icon-button.danger:hover{background:#fff0f0;color:#d24d5b}
+.todo-form{background:#fafaff;border:1px solid #e7e4fb;border-radius:12px;padding:17px;margin-bottom:20px}
+.form-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}
+.form-title h3{font:700 14px Manrope;margin:0}
+.field{width:100%;border:1px solid #e4e5ed;background:#fff;border-radius:8px;padding:10px 11px;font-size:12px;outline:none;margin-bottom:9px;color:#202438}
+.field:focus{border-color:#8c82e4;box-shadow:0 0 0 3px #6558d315}
+textarea.field{resize:vertical}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-row label{font-size:10px;color:#77798b;font-weight:700}
+.form-row .field{display:block;margin-top:6px}
+.form-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:3px}
+.error-banner{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;background:#fff0f0;color:#b43d4b;border-radius:8px;font-size:11px;margin-bottom:14px}
+.error-banner button{border:0;background:none;color:inherit}
+.empty-state{min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#999;text-align:center}
+.empty-icon{width:48px;height:48px;display:grid;place-items:center;background:#f1efff;color:#6558d3;border-radius:15px;margin-bottom:12px}
+.empty-state h3{font:700 14px Manrope;color:#45485c;margin:0 0 6px}
+.empty-state p{font-size:11px;margin-bottom:14px}
+footer{text-align:center;padding:25px;color:#a0a2b0;font-size:10px}
+.spin{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:650px){.app-shell{padding:0 15px}.topbar{height:65px}.topbar-label{font-size:8px}.hero{padding:42px 0 30px;align-items:flex-start;flex-direction:column;gap:25px}.hero-stats{gap:30px}.workspace{padding:18px 13px}.toolbar{align-items:stretch;flex-direction:column}.filters{justify-content:space-between}.filter{padding:8px 9px}.search-box input{width:100%}.search-box{width:100%}.section-heading h2{font-size:19px}.primary-button{padding:10px 11px}.form-row{grid-template-columns:1fr}.todo-card{padding:12px;gap:9px}}
