@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  background-color: #f4f1ea;
+}
+
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  max-width: 1250px;
+  min-height: 50vh;
+  margin: 2rem auto;
+  margin-top: 100px;
+  padding: 3rem 2.5rem;
+  background-color: #fcfbf8;
+  border: 1px solid #e4e0d8;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(33, 62, 59, 0.05);
+  color: #1f2421;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.25s ease;
+}
+
+.home-content {
+  flex: 1;
+  max-width: 500px;
+}
+
+.home-content h2 {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 700;
+  color: #213e3b;
+  letter-spacing: -0.02em;
+  margin: 0 0 1rem;
+}
+
+.home-content p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #4f5452;
+  margin: 0 0 1.75rem;
+}
+
+.home-btn-link {
+  text-decoration: none;
+  display: inline-block;
+}
+
+.home-btn {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #213e3b;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.15s ease,
+    box-shadow 0.2s ease;
+}
+
+.home-btn:hover {
+  background-color: #2d524e;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(33, 62, 59, 0.22);
+}
+
+.home-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.home-image img {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid #e4e1d8;
+  box-shadow: 0 12px 28px rgba(33, 62, 59, 0.1);
+  object-fit: cover;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+    margin: 1rem;
+    padding: 2rem 1.25rem;
+    gap: 2rem;
+  }
+
+  .home-image img {
+    max-width: 100%;
+  }
+}

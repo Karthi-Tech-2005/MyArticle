@@ -1,0 +1,54 @@
+@import url("https://googleapis.com");
+
+:root {
+  --bg-paper: #faf8f5;
+  --bg-card: #ffffff;
+  --teal-primary: #2b4642;
+  --teal-dark: #1d302d;
+  --teal-soft: #eef3f2;
+  --accent-rust: #c85a32;
+  --text-main: #1f2933;
+  --text-muted: #52606d;
+  --border-subtle: #e4e0d8;
+  --shadow-sm: 0 4px 12px rgba(43, 70, 66, 0.05);
+  --shadow-lg: 0 16px 36px rgba(43, 70, 66, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-paper);
+  color: var(--text-main);
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.serif-title {
+  font-family: "Lora", Georgia, serif;
+}
+
+/* Smooth fade-in animation for every page */
+.page-animate {
+  animation: fadeUp 0.45s ease-out forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

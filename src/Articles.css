@@ -1,0 +1,125 @@
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  min-height: 82vh;
+}
+
+.page-header {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 3.5rem auto;
+}
+
+.section-kicker {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--accent-rust);
+  margin-bottom: 0.5rem;
+}
+
+.page-header h1 {
+  font-size: 2.75rem;
+  font-weight: 700;
+  color: var(--teal-primary);
+  margin: 0 0 0.75rem 0;
+}
+
+.page-header p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.article-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 2rem;
+}
+
+.article-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-top: 4px solid var(--teal-primary);
+  border-radius: 14px;
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-top-color 0.25s ease;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.article-tag {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--teal-primary);
+  background-color: var(--teal-soft);
+  padding: 0.3rem 0.75rem;
+  border-radius: 6px;
+}
+
+.article-number {
+  font-family: "Lora", Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #cbd2d9;
+}
+
+.article-card h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--teal-primary);
+  margin: 0 0 0.85rem 0;
+  line-height: 1.3;
+}
+
+.article-card p {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0 0 2rem 0;
+  flex-grow: 1;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.read-time {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.read-more-btn {
+  background-color: transparent;
+  color: var(--teal-primary);
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.5rem 0.9rem;
+  border: 1.5px solid var(--teal-primary);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.read-more-btn:hover {
+  background-color: var(--teal-primary);
+  color: #ffffff;
+}
